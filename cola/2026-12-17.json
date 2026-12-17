@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-17",
+ "hora": "09:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "3 mitos de zapatillas que todo el mundo se cree 👟 #Shorts",
+ "descripcion": "¿Zapatillas al congelador para quitar el olor? ¿A la secadora? Mitos de cuidado de zapatillas, explicados en 20 segundos.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #Barcelona #ElsEncants",
+ "tags": [
+  "zapatillas",
+  "mitos zapatillas",
+  "cuidar zapatillas",
+  "limpiar zapatillas",
+  "sneakers",
+  "Encants",
+  "Barcelona",
+  "outlet zapatillas",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-17.mp4",
+ "proyecto": "2026-12-17_tres_mitos",
+ "formato": "5 Mito o realidad",
+ "gancho": "Tres cosas de zapatillas que todos creen… y son mentira.",
+ "tecnica": "2.5D + subtítulos dinámicos; gancho y primer subtítulo visibles desde el fotograma 1; sello MITO por afirmación; final en bucle de frase partida ('Y ojo, porque hay…' → 'Tres cosas…')",
+ "experimento": "E1-A* (corto; salió 24,1 s, 2 s por encima del rango 15–22)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-17T05:50:16+00:00"
+ }
+}
