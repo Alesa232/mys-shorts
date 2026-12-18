@@ -2,7 +2,7 @@
  "fecha": "2026-12-17",
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "3 mitos de zapatillas que todo el mundo se cree 👟 #Shorts",
  "descripcion": "¿Zapatillas al congelador para quitar el olor? ¿A la secadora? Mitos de cuidado de zapatillas, explicados en 20 segundos.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #Barcelona #ElsEncants",
  "tags": [
@@ -27,5 +27,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-17T05:50:16+00:00"
- }
+ },
+ "video_id": "NYqTm0GrVAc",
+ "url": "https://youtube.com/shorts/NYqTm0GrVAc"
 }
