@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-18",
+ "hora": "09:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "POV: vas a los Encants «solo a mirar» 👟😅 #Shorts",
+ "descripcion": "Entras en Els Encants diciendo «solo vengo a mirar»… y ya sabes cómo acaba. Zapatillas y ropa en el Mercat dels Encants, Barcelona.\nPlanta 2, letra E, puestos 767 y 768 · metro Glòries.\n\n#Shorts #zapatillas #sneakers #Barcelona #ElsEncants",
+ "tags": [
+  "zapatillas",
+  "POV zapatillas",
+  "Encants",
+  "Els Encants",
+  "Mercat dels Encants",
+  "Barcelona",
+  "sneakers",
+  "outlet zapatillas",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "23",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-18.mp4",
+ "proyecto": "2026-12-18_pov_solo_mirar",
+ "formato": "8 POV / humor",
+ "gancho": "Entras en los Encants diciendo «solo vengo a mirar».",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; POV en tarjeta (no en la voz); cuenta del puesto con ✓ para tarjeta/efectivo; final en bucle de frase partida ('¿no venías solo a…' → '…solo vengo a mirar')",
+ "experimento": "E1-A (corto, 19,9 s)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-18T05:49:32+00:00"
+ }
+}
