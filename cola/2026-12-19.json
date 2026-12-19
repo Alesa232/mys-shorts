@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-19",
+ "hora": "09:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "¿Mito o realidad? 3 cosas de zapatillas 👟 #Shorts",
+ "descripcion": "¿Las zapatillas ceden si te aprietan? ¿Por qué se llaman sneakers? ¿Se estropean aunque no las uses? Mito o realidad, en 20 segundos.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #Barcelona #ElsEncants",
+ "tags": [
+  "zapatillas",
+  "mito o realidad",
+  "sneakers",
+  "curiosidades zapatillas",
+  "talla zapatillas",
+  "Encants",
+  "Barcelona",
+  "outlet zapatillas",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-19.mp4",
+ "proyecto": "2026-12-19_mito_realidad",
+ "formato": "5 Mito o realidad",
+ "gancho": "¿Mito o realidad? A ver si aciertas las tres.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; mezcla MITO/REALIDAD (no todo mito) para que el espectador apueste; pausas recortadas; final en bucle de frase partida ('¿Mito o…' → '¿Mito o realidad?'); mismo plano (puesto) al principio y al final",
+ "experimento": "E1-A (corto, 22 s) — 3er vídeo de la variante A",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-19T05:52:24+00:00"
+ }
+}
