@@ -2,7 +2,7 @@
  "fecha": "2026-12-18",
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "POV: vas a los Encants «solo a mirar» 👟😅 #Shorts",
  "descripcion": "Entras en Els Encants diciendo «solo vengo a mirar»… y ya sabes cómo acaba. Zapatillas y ropa en el Mercat dels Encants, Barcelona.\nPlanta 2, letra E, puestos 767 y 768 · metro Glòries.\n\n#Shorts #zapatillas #sneakers #Barcelona #ElsEncants",
  "tags": [
@@ -27,5 +27,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-18T05:49:32+00:00"
- }
+ },
+ "video_id": "aV1_0HQMLRI",
+ "url": "https://youtube.com/shorts/aV1_0HQMLRI"
 }
