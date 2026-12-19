@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-19",
+ "turno": 2,
+ "hora": "19:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "¿Para qué sirve el último agujero de tus zapatillas? 👟 #Shorts",
+ "descripcion": "El agujero extra de arriba de tus zapatillas sirve para el nudo de corredor: el talón no se sale y menos roces. Truco de cordones en 25 segundos.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #cordones #trucos #Barcelona",
+ "tags": [
+  "zapatillas",
+  "cordones",
+  "atar cordones",
+  "agujero extra zapatillas",
+  "nudo de corredor",
+  "trucos zapatillas",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-19_2.mp4",
+ "proyecto": "2026-12-19b_ultimo_agujero",
+ "formato": "10 ¿Para qué sirve?",
+ "gancho": "¿Para qué sirve el último agujero de tus zapatillas?",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; formato nuevo 10 ¿Para qué sirve?; iconos nuevos agujero/cordón/candado; música alegre; bucle de frase partida ('la próxima vez que alguien te pregunte…' → '¿Para qué sirve…?') y mismo plano/icono al principio y al final",
+ "experimento": "E6 (formato 10, 1/3) · E1-B* (largo; 27,2 s, justo por debajo de 28)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-19T09:45:31+00:00"
+ }
+}
