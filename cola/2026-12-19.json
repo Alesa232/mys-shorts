@@ -2,7 +2,7 @@
  "fecha": "2026-12-19",
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "¿Mito o realidad? 3 cosas de zapatillas 👟 #Shorts",
  "descripcion": "¿Las zapatillas ceden si te aprietan? ¿Por qué se llaman sneakers? ¿Se estropean aunque no las uses? Mito o realidad, en 20 segundos.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #Barcelona #ElsEncants",
  "tags": [
@@ -27,5 +27,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-19T05:52:24+00:00"
- }
+ },
+ "video_id": "ijUntwHovZI",
+ "url": "https://youtube.com/shorts/ijUntwHovZI"
 }
