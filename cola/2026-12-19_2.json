@@ -3,7 +3,7 @@
  "turno": 2,
  "hora": "19:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "¿Para qué sirve el último agujero de tus zapatillas? 👟 #Shorts",
  "descripcion": "El agujero extra de arriba de tus zapatillas sirve para el nudo de corredor: el talón no se sale y menos roces. Truco de cordones en 25 segundos.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #cordones #trucos #Barcelona",
  "tags": [
@@ -28,5 +28,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-19T09:45:31+00:00"
- }
+ },
+ "video_id": "8DKZR5pqDH4",
+ "url": "https://youtube.com/shorts/8DKZR5pqDH4"
 }
