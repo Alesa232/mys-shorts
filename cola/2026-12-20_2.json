@@ -3,7 +3,7 @@
  "turno": 2,
  "hora": "19:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "¿Qué significa «deadstock»? Diccionario sneaker 👟📖 #Shorts",
  "descripcion": "Deadstock, beaters y grial: qué significan estas palabras del mundo de las zapatillas, explicado en 25 segundos.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #sneakerhead #Barcelona",
  "tags": [
@@ -29,5 +29,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-20T05:55:35+00:00"
- }
+ },
+ "video_id": "FOG3ks_izxc",
+ "url": "https://youtube.com/shorts/FOG3ks_izxc"
 }
