@@ -3,7 +3,7 @@
  "turno": 2,
  "hora": "19:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "Tipos de personas comprando zapatillas para regalar 🎁👟 #Shorts",
  "descripcion": "¿Regalas zapatillas estas fiestas? El que no sabe la talla, el que se las prueba él, el que tarda una hora… ¿Cuál eres tú? Truco: la talla viene en la etiqueta de dentro.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768. Cambios y devoluciones en 30 días, sin usar.\n\n#Shorts #zapatillas #regalos #Navidad #Barcelona",
  "tags": [
@@ -29,5 +29,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-21T05:56:06+00:00"
- }
+ },
+ "video_id": "DQr1mfjjsvY",
+ "url": "https://youtube.com/shorts/DQr1mfjjsvY"
 }
