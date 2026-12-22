@@ -23,11 +23,11 @@
  "proyecto": "2026-12-22_secar_mojadas",
  "formato": "11 Errores con tus zapatillas",
  "gancho": "Tres errores al secar tus zapatillas mojadas.",
- "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 11 Errores (2/3); iconos nuevos radiador (ondas de calor), plantilla (con flecha de sacar) y papel de periódico; la tarjeta de MOJADAS + 3 ERRORES desde el fotograma 1; tema de temporada (invierno/lluvia); bucle de frase partida con las 3 tarjetas ERROR al final",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 11 Errores (2/3); iconos nuevos radiador (ondas de calor), plantilla (con flecha de sacar) y papel de periódico; las dos tarjetas del gancho (MOJADAS + 3 ERRORES) desde el fotograma 1; tema de temporada (invierno/lluvia); bucle de frase partida con las 3 tarjetas ERROR al final",
  "experimento": "E6 (formato 11, 2/3) · E1-B* (27,1 s) · E7-A (09:00)",
  "qa": {
   "ok": true,
   "pruebas": 17,
-  "fecha": "2026-12-22T05:51:48+00:00"
+  "fecha": "2026-12-22T05:54:47+00:00"
  }
 }
