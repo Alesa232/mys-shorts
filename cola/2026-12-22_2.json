@@ -1,0 +1,34 @@
+{
+ "fecha": "2026-12-22",
+ "turno": 2,
+ "hora": "19:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "¿Qué es un «colorway»? Diccionario sneaker ep. 2 👟🎨 #Shorts",
+ "descripcion": "Colorway, OG y retro: qué significan estas palabras del mundo de las zapatillas, en menos de 20 segundos. Episodio 2 del Diccionario sneaker.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #sneakerhead #Barcelona",
+ "tags": [
+  "zapatillas",
+  "sneakers",
+  "colorway",
+  "qué es colorway",
+  "OG",
+  "retro",
+  "diccionario sneaker",
+  "sneakerhead",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-22_2.mp4",
+ "proyecto": "2026-12-22b_diccionario_colorway",
+ "formato": "13 Diccionario sneaker",
+ "gancho": "¿Qué es un colorway? Diccionario sneaker, episodio dos.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 13 Diccionario (2/3) como serie numerada (EP. 2 en tarjeta y título); iconos nuevos paleta de colores (colorway), medalla OG y flecha retro; las dos tarjetas del gancho (EP. 2 + COLORWAY) desde el fotograma 1; corto (19,4 s); bucle de frase partida ('si alguien te pregunta…' → '¿Qué es un colorway?') con el mismo plano y tarjetas al principio y al final",
+ "experimento": "E6 (formato 13, 2/3) · E1-A (19,4 s) · E7-B (19:00) · gancho pregunta (el ep. 1 fue afirmación)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-22T05:55:01+00:00"
+ }
+}
