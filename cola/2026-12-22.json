@@ -3,7 +3,7 @@
  "turno": 1,
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "3 errores al secar tus zapatillas mojadas 👟💧 #Shorts",
  "descripcion": "Cómo secar zapatillas mojadas sin estropearlas: nada de radiador, saca plantillas y cordones, y cambia el papel de dentro cuando se empape.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #consejos #Barcelona",
  "tags": [
@@ -29,5 +29,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-22T05:54:47+00:00"
- }
+ },
+ "video_id": "QadjEi7KUnk",
+ "url": "https://youtube.com/shorts/QadjEi7KUnk"
 }
