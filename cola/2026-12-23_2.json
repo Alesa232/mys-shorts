@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-23",
+ "turno": 2,
+ "hora": "19:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "¿Para qué sirve el plástico de la punta del cordón? 👟🤔 #Shorts",
+ "descripcion": "Herrete, lengüeta y la pestaña del talón: tres partes de tus zapatillas que usas cada día y para qué sirven. Zapatillas y ropa en el Mercat dels Encants, Barcelona.\nPlanta 2, letra E, puestos 767 y 768 · metro Glòries.\n\n#Shorts #zapatillas #sneakers #Barcelona #ElsEncants",
+ "tags": [
+  "herrete",
+  "punta del cordón",
+  "lengüeta zapatilla",
+  "partes de una zapatilla",
+  "para qué sirve",
+  "zapatillas",
+  "sneakers",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "23",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-23_2.mp4",
+ "proyecto": "2026-12-23b_para_que_sirven_3",
+ "formato": "10 ¿Para qué sirve?",
+ "gancho": "El plástico de la punta del cordón tiene nombre: herrete.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 3 iconos nuevos (herrete, lengüeta, pestaña del talón con flecha); tarjeta «¿ESTO?» desde el fotograma 1 y la respuesta (HERRETE) salta justo al decirla; primer y último plano iguales (puesto de cerca sin personaje, para que el subtítulo no tape nada) + frase partida («…eso de la punta…» → «El plástico de la punta del cordón…»); música «urbano»",
+ "experimento": "E6 (10 ¿Para qué sirve?, 2/3) · E1-A (21,5 s) · E7-B (19:00) · gancho afirmación (el 1.º de este formato fue pregunta)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-23T05:53:15+00:00"
+ }
+}
