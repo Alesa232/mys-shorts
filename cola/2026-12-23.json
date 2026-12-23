@@ -1,0 +1,34 @@
+{
+ "fecha": "2026-12-23",
+ "turno": 1,
+ "hora": "09:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "POV: es 23 de diciembre y aún no tienes el regalo 🎁😅 #Shorts",
+ "descripcion": "¿Regalo de última hora y no sabes su talla? Gorras, mochilas, gafas y zapatillas en el Mercat dels Encants, Barcelona. Cambios en 30 días, sin usar.\nPlanta 2, letra E, puestos 767 y 768 · metro Glòries · lunes, miércoles, viernes y sábado de 9 a 19 h.\n\n#Shorts #regalosdenavidad #zapatillas #Barcelona #ElsEncants",
+ "tags": [
+  "regalo de última hora",
+  "regalos de Navidad",
+  "POV",
+  "zapatillas",
+  "gorras",
+  "mochilas",
+  "Encants",
+  "Els Encants",
+  "Mercat dels Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "23",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-23.mp4",
+ "proyecto": "2026-12-23_pov_regalo_23",
+ "formato": "8 POV / humor",
+ "gancho": "Es veintitrés de diciembre y aún no tienes el regalo.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; POV de temporada (publicado el mismo 23 dic); 4 iconos nuevos (calendario «23 DIC», gorra, mochila, gafas); 2 tarjetas del gancho desde el fotograma 1; primera fila de 3 tarjetas con ✓; plano de zapatillas sin personaje para que el subtítulo no tape la cara; bucle de frase partida («…que es veintitrés de…» → «Es veintitrés de diciembre…»)",
+ "experimento": "E6 (8 POV, 2/3) · E1-A (21,1 s) · E7-A (09:00)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-23T05:51:48+00:00"
+ }
+}
