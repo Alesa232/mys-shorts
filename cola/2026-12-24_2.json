@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-24",
+ "turno": 2,
+ "hora": "19:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "Tipos de personas cuando les regalan zapatillas 🎁👟 #Shorts",
+ "descripcion": "Los 4 tipos de personas que ves cuando alguien abre unas zapatillas de regalo, y el truco del listo: probarlas por la tarde y con tus calcetines. ¿Cuál eres tú?\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #Navidad #Barcelona",
+ "tags": [
+  "tipos de personas",
+  "regalar zapatillas",
+  "zapatillas de regalo",
+  "Navidad",
+  "probarse zapatillas",
+  "sneakers",
+  "zapatillas",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-24_2.mp4",
+ "proyecto": "2026-12-24b_tipos_reciben",
+ "formato": "14 Tipos de personas",
+ "gancho": "Tipos de personas cuando les regalan zapatillas.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 14 Tipos de personas (3/3); iconos nuevos pijama, atardecer y calcetín; el 'listo' mantiene su aspecto en dos planos seguidos (continuidad del personaje); mejora: guion más corto (objetivo ≤ 21 s) y una sola tarjeta por tipo para que se lea al instante; bucle de frase partida ('vas a ver a todos estos…' → 'Tipos de personas…') con el mismo plano, personaje e iconos; publicado en Nochebuena a las 19:00; música alegre",
+ "experimento": "E6 (formato 14, 3/3) · E1-A · E7-B (19:00) · gancho identificación",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-24T06:00:02+00:00"
+ }
+}
