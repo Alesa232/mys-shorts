@@ -3,7 +3,7 @@
  "turno": 1,
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "POV: es 23 de diciembre y aún no tienes el regalo 🎁😅 #Shorts",
  "descripcion": "¿Regalo de última hora y no sabes su talla? Gorras, mochilas, gafas y zapatillas en el Mercat dels Encants, Barcelona. Cambios en 30 días, sin usar.\nPlanta 2, letra E, puestos 767 y 768 · metro Glòries · lunes, miércoles, viernes y sábado de 9 a 19 h.\n\n#Shorts #regalosdenavidad #zapatillas #Barcelona #ElsEncants",
  "tags": [
@@ -30,5 +30,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-23T05:51:48+00:00"
- }
+ },
+ "video_id": "BJugbu7Pd7k",
+ "url": "https://youtube.com/shorts/BJugbu7Pd7k"
 }
