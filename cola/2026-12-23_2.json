@@ -3,7 +3,7 @@
  "turno": 2,
  "hora": "19:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "¿Para qué sirve el plástico de la punta del cordón? 👟🤔 #Shorts",
  "descripcion": "Herrete, lengüeta y la pestaña del talón: tres partes de tus zapatillas que usas cada día y para qué sirven. Zapatillas y ropa en el Mercat dels Encants, Barcelona.\nPlanta 2, letra E, puestos 767 y 768 · metro Glòries.\n\n#Shorts #zapatillas #sneakers #Barcelona #ElsEncants",
  "tags": [
@@ -29,5 +29,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-23T05:53:15+00:00"
- }
+ },
+ "video_id": "TnG3fGtb7LM",
+ "url": "https://youtube.com/shorts/TnG3fGtb7LM"
 }
