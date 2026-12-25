@@ -3,7 +3,7 @@
  "turno": 2,
  "hora": "19:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "Tipos de personas cuando les regalan zapatillas 🎁👟 #Shorts",
  "descripcion": "Los 4 tipos de personas que ves cuando alguien abre unas zapatillas de regalo, y el truco del listo: probarlas por la tarde y con tus calcetines. ¿Cuál eres tú?\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #Navidad #Barcelona",
  "tags": [
@@ -29,5 +29,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-24T06:00:02+00:00"
- }
+ },
+ "video_id": "43F1AEVLKgk",
+ "url": "https://youtube.com/shorts/43F1AEVLKgk"
 }
