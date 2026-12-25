@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-25",
+ "turno": 1,
+ "hora": "09:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "¿Mito o realidad? 3 cosas de tallas de zapatillas 👟🎁 #Shorts",
+ "descripcion": "¿Te han regalado zapatillas? Tres mitos y realidades sobre la talla: marcas, pies distintos y si la talla cambia de adulto.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #mitoorealidad #Barcelona",
+ "tags": [
+  "talla zapatillas",
+  "mito o realidad",
+  "tallas zapatillas marcas",
+  "un pie más grande que otro",
+  "regalo zapatillas",
+  "sneakers",
+  "zapatillas",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-25.mp4",
+ "proyecto": "2026-12-25_mitos_tallas",
+ "formato": "5 Mito o realidad",
+ "gancho": "Si hoy te han regalado zapatillas, mira estas tres cosas de tallas: ¿mito o realidad?",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 5 Mito o realidad (3/3); NUEVO en el motor: contador de progreso 1·2·3 bajo la marca (el punto actual crece en naranja, los hechos en verde) para retener hasta el tercer punto; iconos nuevos pies, misma_talla y pie_crece; gancho de temporada (25 dic, regalos); bucle frase partida 'pruébatelas con calma, sobre todo…' → 'si hoy te han regalado zapatillas'; mismo plano y tarjetas al principio y al final; música alegre",
+ "experimento": "E6 (formato 5, 3/3) · E1-B (32,3 s) · E7-A (09:00) · gancho afirmación · contador de progreso (1/3 de la prueba)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-25T05:53:56+00:00"
+ }
+}
