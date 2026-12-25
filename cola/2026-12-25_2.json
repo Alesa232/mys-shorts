@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-25",
+ "turno": 2,
+ "hora": "19:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "POV: tu colega de fuera solo quiere zapatillas 👟😂 #Shorts",
+ "descripcion": "Cuando un amigo de fuera te pide zapatillas en Barcelona: Encants, metro Glòries, planta 2 letra E, y te atienden también en inglés.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #Barcelona #Encants #pov",
+ "tags": [
+  "pov zapatillas",
+  "zapatillas Barcelona",
+  "Encants Barcelona",
+  "Mercat dels Encants",
+  "turista Barcelona",
+  "sneakers Barcelona",
+  "zapatillas",
+  "Glòries",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-25_2.mp4",
+ "proyecto": "2026-12-25b_pov_colega_fuera",
+ "formato": "8 POV / humor",
+ "gancho": "POV: tu colega de fuera viene a Barcelona y solo quiere zapatillas.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 8 POV (3/3); mismo personaje (el colega: sudadera verde, gorra) en todas las escenas; iconos nuevos avion, metro y hola; fila de 3 tarjetas que saltan con cada dato del camino; bucle frase partida 'el año que viene, ya sabes:' → 'POV: tu colega de fuera…' con el mismo plano y tarjetas al principio y al final; música urbano",
+ "experimento": "E6 (formato 8, 3/3) · E1-A · E7-B (19:00) · gancho situación",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-25T05:57:01+00:00"
+ }
+}
