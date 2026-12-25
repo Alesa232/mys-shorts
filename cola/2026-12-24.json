@@ -3,7 +3,7 @@
  "turno": 1,
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "¿Zapatillas de caña alta o caña baja? Solo puedes elegir una 👟🤔 #Shorts",
  "descripcion": "Caña alta o caña baja: pros y contras de cada tipo de zapatilla en 20 segundos. ¿Tú cuál eliges? Comenta 1 o 2.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #encuesta #Barcelona",
  "tags": [
@@ -30,5 +30,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-24T05:59:28+00:00"
- }
+ },
+ "video_id": "pUcQMIuERKM",
+ "url": "https://youtube.com/shorts/pUcQMIuERKM"
 }
