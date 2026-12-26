@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-26",
+ "turno": 1,
+ "hora": "09:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "3 errores al lavar tus zapatillas 👟🫧 #Shorts",
+ "descripcion": "Cómo lavar zapatillas sin estropearlas: agua fría, cepillo suave y detergente líquido.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #consejos #Barcelona",
+ "tags": [
+  "zapatillas",
+  "lavar zapatillas",
+  "cómo lavar zapatillas",
+  "limpiar zapatillas",
+  "cuidar zapatillas",
+  "sneakers",
+  "consejos zapatillas",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-26.mp4",
+ "proyecto": "2026-12-26_errores_lavar",
+ "formato": "11 Errores con tus zapatillas",
+ "gancho": "Si lavas tus zapatillas así, las estás estropeando: tres errores.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 11 Errores (3/3); contador de progreso 1·2·3 (E8, 2/3); 5 iconos nuevos (termómetro, agua fría, cepillo, detergente en polvo, jabón líquido); tarjeta ✗/✓ por error con la alternativa; las dos tarjetas del gancho (LAVAR + 3 ERRORES) desde el fotograma 1; bucle de frase partida («Así que ya sabes:» → gancho) con las 3 tarjetas ERROR",
+ "experimento": "E6 (formato 11, 3/3) · E8-A (contador, 2/3) · E7-A (09:00)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-26T05:54:04+00:00"
+ }
+}
