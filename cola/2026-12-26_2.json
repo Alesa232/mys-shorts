@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-26",
+ "turno": 2,
+ "hora": "19:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "¿Para qué sirven los agujeritos de las Converse? 👟🤔 #Shorts",
+ "descripcion": "Para qué sirven los dos agujeritos del lateral de las Converse y la bolsita de gel de sílice de la caja de tus zapatillas.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #curiosidades #Barcelona",
+ "tags": [
+  "zapatillas",
+  "Converse",
+  "agujeros Converse",
+  "para qué sirve",
+  "gel de sílice",
+  "curiosidades zapatillas",
+  "sneakers",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-26_2.mp4",
+ "proyecto": "2026-12-26b_agujeros_silice",
+ "formato": "10 ¿Para qué sirve?",
+ "gancho": "¿Para qué sirven estos dos agujeritos del lateral de las Converse?",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 10 ¿Para qué sirve? (3/3); dos objetos en un vídeo (agujeritos laterales + bolsita de la caja); 4 iconos nuevos (zapatilla de lona con ojales laterales, aire, bolsita de sílice, NO COMER); mismo plano y mismas tarjetas (¿ESTO? + ¿PARA QUÉ?) al principio y al final para el bucle",
+ "experimento": "E6 (formato 10, 3/3) · E7-B (19:00)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-26T05:55:07+00:00"
+ }
+}
