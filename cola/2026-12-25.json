@@ -3,7 +3,7 @@
  "turno": 1,
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "¿Mito o realidad? 3 cosas de tallas de zapatillas 👟🎁 #Shorts",
  "descripcion": "¿Te han regalado zapatillas? Tres mitos y realidades sobre la talla: marcas, pies distintos y si la talla cambia de adulto.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #mitoorealidad #Barcelona",
  "tags": [
@@ -29,5 +29,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-25T05:53:56+00:00"
- }
+ },
+ "video_id": "sOKHOKCru3w",
+ "url": "https://youtube.com/shorts/sOKHOKCru3w"
 }
