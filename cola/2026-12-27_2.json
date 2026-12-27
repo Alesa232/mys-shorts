@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-27",
+ "turno": 2,
+ "hora": "19:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "¿Qué es un drop, un restock y una collab? Diccionario sneaker ep. 3 👟📦 #Shorts",
+ "descripcion": "Drop, restock y collab: qué significan tres palabras del mundo de las zapatillas. Episodio 3 del Diccionario sneaker. ¿Cuántas sabías?\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #sneakerhead #Barcelona",
+ "tags": [
+  "diccionario sneaker",
+  "qué es un drop",
+  "restock zapatillas",
+  "collab zapatillas",
+  "sneakerhead",
+  "sneakers",
+  "zapatillas",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-27_2.mp4",
+ "proyecto": "2026-12-27b_diccionario_drop",
+ "formato": "13 Diccionario sneaker",
+ "gancho": "Si sabes qué significan estas tres palabras, eres sneakerhead: drop, restock y collab.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 13 Diccionario (3/3); MEJORA del formato más flojo: gancho reto («si sabes estas tres palabras, eres sneakerhead») con las 3 tarjetas desde el fotograma 1 + contador 1·2·3 (primera vez en Diccionario) + pregunta para comentar; iconos nuevos drop, restock y collab; bucle frase partida 'Porque ya sabes:' → 'Si sabes qué significan…', mismas tarjetas al principio y al final; música alegre",
+ "experimento": "E6 (formato 13, 3/3: cierra la 1ª ronda) · E1-A (24,4 s) · E7-B (19:00) · gancho reto · contador fuera de E8 (no cuenta como lista mito/errores)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-27T05:59:48+00:00"
+ }
+}
