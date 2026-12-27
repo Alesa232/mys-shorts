@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-27",
+ "turno": 1,
+ "hora": "09:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "¿Mito o realidad? El origen de Converse, Stan Smith y Air Force 1 👟 #Shorts",
+ "descripcion": "¿Sabes de dónde vienen tres de las zapatillas más famosas? Converse, Stan Smith y Air Force 1: ¿mito o realidad?\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #mitoorealidad #Barcelona",
+ "tags": [
+  "mito o realidad",
+  "historia zapatillas",
+  "Air Force 1",
+  "Stan Smith",
+  "Converse",
+  "sneakers",
+  "zapatillas",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-27.mp4",
+ "proyecto": "2026-12-27_mitos_nombres",
+ "formato": "5 Mito o realidad",
+ "gancho": "Tres zapatillas que lleva todo el mundo y casi nadie sabe de dónde vienen: ¿mito o realidad?",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 5 Mito o realidad (2ª ronda, 4º vídeo); contador 1·2·3 (E8 3/3); MEJORA: el sello MITO/REALIDAD se queda en pantalla durante la explicación (antes duraba ~0,4 s); iconos nuevos raqueta (y drop, restock, collab para el 2º vídeo); subtítulos sin comillas «» (salían como <<); tema nuevo: origen de nombres de modelos; bucle frase partida 'Así que ya lo sabes: son…' → 'Tres zapatillas que…', mismo plano y tarjetas al principio y al final; música urbano",
+ "experimento": "E8-A (contador, 3/3) · E1-B (34,6 s) · E7-A (09:00) · formato 5 ronda 2 (el que más engancha) · gancho pregunta",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-27T05:57:33+00:00"
+ }
+}
