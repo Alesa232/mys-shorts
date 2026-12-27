@@ -3,7 +3,7 @@
  "turno": 2,
  "hora": "19:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "fallido",
  "titulo": "¿Para qué sirven los agujeritos de las Converse? 👟🤔 #Shorts",
  "descripcion": "Para qué sirven los dos agujeritos del lateral de las Converse y la bolsita de gel de sílice de la caja de tus zapatillas.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #curiosidades #Barcelona",
  "tags": [
@@ -29,5 +29,6 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-26T05:55:07+00:00"
- }
+ },
+ "motivo": "Zapier run 01a2b382: paso subir-a-youtube agotó reintentos, YouTube 429 Too Many Requests; no aparece en el canal"
 }
