@@ -3,7 +3,7 @@
  "turno": 1,
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "3 errores al lavar tus zapatillas 👟🫧 #Shorts",
  "descripcion": "Cómo lavar zapatillas sin estropearlas: agua fría, cepillo suave y detergente líquido.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #consejos #Barcelona",
  "tags": [
@@ -29,5 +29,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-26T05:54:04+00:00"
- }
+ },
+ "video_id": "xqn7W3N-UgY",
+ "url": "https://youtube.com/shorts/xqn7W3N-UgY"
 }
