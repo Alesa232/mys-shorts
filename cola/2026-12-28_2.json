@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-28",
+ "turno": 2,
+ "hora": "19:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "¿Zapatillas con cordones o sin cordones? Elige una 👟🤔 #Shorts",
+ "descripcion": "¿Con cordones o sin cordones? Y por qué se te desatan solos los cordones, según un estudio de la Universidad de Berkeley. Comenta 1 o 2.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #cordones #Barcelona",
+ "tags": [
+  "cordones",
+  "zapatillas sin cordones",
+  "por qué se desatan los cordones",
+  "encuesta",
+  "tú qué eliges",
+  "sneakers",
+  "zapatillas",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-28_2.mp4",
+ "proyecto": "2026-12-28b_cordones_o_sin",
+ "formato": "12 Encuesta",
+ "gancho": "¿Con cordones o sin cordones? Solo puedes quedarte con una.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 12 Encuesta (3/3, cierra la 1ª ronda de formatos sin fotos); MEJORA: marcador 1 vs 2 arriba (CORDONES vs SIN CORDONES) que suma un punto con cada ✓ y acaba en empate para empujar a comentar; iconos nuevos con_cordones, sin_cordones, nudo_suelto y ajuste; dato científico real (estudio de Berkeley) en vez de solo opinión; las dos tarjetas del gancho desde el fotograma 1; bucle de frase partida 'porque tú decides:' → '¿Con cordones o sin cordones?' con las mismas tarjetas; 28,3 s; música urbano",
+ "experimento": "E6 (formato 12, 3/3 → 1ª ronda completa) · E1-A · E7-B (19:00) · gancho pregunta · marcador 1 vs 2 (nuevo)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-28T05:55:01+00:00"
+ }
+}
