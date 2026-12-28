@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-28",
+ "turno": 1,
+ "hora": "09:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "Tipos de personas un lunes en los Encants 👟😂 #Shorts",
+ "descripcion": "Los 4 tipos de personas que vienen al puesto un lunes en el Mercat dels Encants. ¿Cuál eres tú?\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #Encants #Barcelona",
+ "tags": [
+  "tipos de personas",
+  "Encants",
+  "mercado de los Encants",
+  "comprar zapatillas",
+  "humor zapatillas",
+  "sneakers",
+  "zapatillas",
+  "Barcelona",
+  "Glòries",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-28.mp4",
+ "proyecto": "2026-12-28_tipos_lunes",
+ "formato": "14 Tipos de personas",
+ "gancho": "Tipos de personas que vienen al puesto un lunes en los Encants.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 14 Tipos de personas (3/3, cierra la 1ª ronda de formatos sin fotos); MEJORA: golpe de zoom de cámara ('punch') al empezar cada tipo, para marcar el corte; iconos nuevos bolsa, calendario LUN y reloj a las 9:00 (el reloj antiguo no marcaba las 9); personaje distinto por tipo; tema de lunes (día de mercado); bucle de frase partida 'vas a ver a todos estos…' → 'Tipos de personas…' con el mismo plano y tarjetas; 23,7 s; música alegre",
+ "experimento": "E6 (formato 14, 3/3 → 1ª ronda completa) · E1-A · E7-A (09:00, 1ª vez de Tipos por la mañana) · gancho identificación · cámara punch (nuevo)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-28T05:52:24+00:00"
+ }
+}
