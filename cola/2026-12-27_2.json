@@ -3,7 +3,7 @@
  "turno": 2,
  "hora": "19:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "fallido",
  "titulo": "¿Qué es un drop, un restock y una collab? Diccionario sneaker ep. 3 👟📦 #Shorts",
  "descripcion": "Drop, restock y collab: qué significan tres palabras del mundo de las zapatillas. Episodio 3 del Diccionario sneaker. ¿Cuántas sabías?\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #sneakerhead #Barcelona",
  "tags": [
@@ -29,5 +29,6 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-27T05:59:48+00:00"
- }
+ },
+ "motivo": "Zapier 19:00: paso subir-a-youtube agotó reintentos, YouTube 429 Too Many Requests (2º día seguido)"
 }
