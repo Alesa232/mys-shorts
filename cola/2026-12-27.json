@@ -3,7 +3,7 @@
  "turno": 1,
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "¿Mito o realidad? El origen de Converse, Stan Smith y Air Force 1 👟 #Shorts",
  "descripcion": "¿Sabes de dónde vienen tres de las zapatillas más famosas? Converse, Stan Smith y Air Force 1: ¿mito o realidad?\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #mitoorealidad #Barcelona",
  "tags": [
@@ -29,5 +29,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-27T05:57:33+00:00"
- }
+ },
+ "video_id": "xrA1M4vFIyI",
+ "url": "https://youtube.com/shorts/xrA1M4vFIyI"
 }
