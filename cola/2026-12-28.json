@@ -3,7 +3,7 @@
  "turno": 1,
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "Tipos de personas un lunes en los Encants 👟😂 #Shorts",
  "descripcion": "Los 4 tipos de personas que vienen al puesto un lunes en el Mercat dels Encants. ¿Cuál eres tú?\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #Encants #Barcelona",
  "tags": [
@@ -29,5 +29,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-28T05:52:24+00:00"
- }
+ },
+ "video_id": "RQVuDT13eZE",
+ "url": "https://youtube.com/shorts/RQVuDT13eZE"
 }
