@@ -1,0 +1,34 @@
+{
+ "fecha": "2026-12-29",
+ "turno": 2,
+ "hora": "19:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "¿Mito o realidad? Las Jordan 1 prohibidas y el logo de Nike 👟 #Shorts",
+ "descripcion": "Historias de zapatillas: ¿la NBA prohibió las Jordan 1? ¿El logo de Nike costó 35 dólares? Mito o realidad.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #Jordan #Barcelona",
+ "tags": [
+  "zapatillas",
+  "mito o realidad",
+  "Jordan 1",
+  "Jordan 1 prohibidas",
+  "Air Ship",
+  "logo de Nike",
+  "historia zapatillas",
+  "sneakers",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2026-12-29_2.mp4",
+ "proyecto": "2026-12-29b_mitos_jordan_logo",
+ "formato": "5 Mito o realidad",
+ "gancho": "Dos historias de zapatillas que cuenta todo el mundo. Una es mentira.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 5 Mito o realidad en versión corta con solo 2 mitos (≤ 24 s; los de 3 mitos duraron 32–35 s y se quedaron en 51–56 % visto); contador 1·2; gancho reto «Una es mentira» con las 2 tarjetas desde el fotograma 1; 3 iconos nuevos (señal de prohibido, billete de 35 $, lápiz); mismo plano y tarjetas al inicio y al final + frase partida",
+ "experimento": "E6 (formato 5, ronda 2) · E1-A (Mito corto, 2 puntos) · E8-A (contador) · E7-B (19:00)",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2026-12-29T05:55:29+00:00"
+ }
+}
