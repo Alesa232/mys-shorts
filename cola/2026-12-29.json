@@ -3,7 +3,7 @@
  "turno": 1,
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "3 errores que hacen que tus zapatillas huelan mal 👟💨 #Shorts",
  "descripcion": "Por qué huelen las zapatillas y cómo evitarlo: alterna pares, calcetines limpios de algodón y que no te aprieten.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #consejos #Barcelona",
  "tags": [
@@ -29,5 +29,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-29T05:53:05+00:00"
- }
+ },
+ "video_id": "8wL0v_jClc8",
+ "url": "https://youtube.com/shorts/8wL0v_jClc8"
 }
