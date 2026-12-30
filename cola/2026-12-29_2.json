@@ -3,7 +3,7 @@
  "turno": 2,
  "hora": "19:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "¿Mito o realidad? Las Jordan 1 prohibidas y el logo de Nike 👟 #Shorts",
  "descripcion": "Historias de zapatillas: ¿la NBA prohibió las Jordan 1? ¿El logo de Nike costó 35 dólares? Mito o realidad.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #Jordan #Barcelona",
  "tags": [
@@ -30,5 +30,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-29T05:55:29+00:00"
- }
+ },
+ "video_id": "st37vZKVEsg",
+ "url": "https://youtube.com/shorts/st37vZKVEsg"
 }
