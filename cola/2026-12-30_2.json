@@ -3,7 +3,7 @@
  "turno": 2,
  "hora": "19:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "Tipos de personas con zapatillas en Nochevieja 👟🍇 #Shorts",
  "descripcion": "Tipos de personas con sus zapatillas en Nochevieja: el que las estrena, el que acaba bailando con ellas en la mano, el de blanco con la uva pisada… ¿Cuál eres tú?\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #Nochevieja #Barcelona",
  "tags": [
@@ -29,5 +29,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-30T05:55:26+00:00"
- }
+ },
+ "video_id": "NzqMFtApV6s",
+ "url": "https://youtube.com/shorts/NzqMFtApV6s"
 }
