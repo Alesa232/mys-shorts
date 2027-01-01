@@ -3,7 +3,7 @@
  "turno": 2,
  "hora": "19:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "¿Para qué sirven estos 3 detalles de las Air Force 1? 👟🤔 #Shorts",
  "descripcion": "La chapita de los cordones se llama dubraé, los agujeritos de la puntera dejan respirar el pie y el círculo de la suela es un punto de pivote para girar en baloncesto.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #airforce1 #Barcelona",
  "tags": [
@@ -30,5 +30,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-31T05:53:34+00:00"
- }
+ },
+ "video_id": "Imfej5-KY7U",
+ "url": "https://youtube.com/shorts/Imfej5-KY7U"
 }
