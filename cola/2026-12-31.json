@@ -3,7 +3,7 @@
  "turno": 1,
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "3 errores al estrenar zapatillas nuevas 👟⚠️ #Shorts",
  "descripcion": "Cómo estrenar zapatillas sin rozaduras: póntelas un rato en casa, calcetines gruesos los primeros días y desátalas siempre para no deformar el talón.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #consejos #Barcelona",
  "tags": [
@@ -30,5 +30,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2026-12-31T05:52:28+00:00"
- }
+ },
+ "video_id": "YpvtnsU_c8U",
+ "url": "https://youtube.com/shorts/YpvtnsU_c8U"
 }
