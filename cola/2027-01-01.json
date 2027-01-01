@@ -1,0 +1,35 @@
+{
+ "fecha": "2027-01-01",
+ "turno": 1,
+ "hora": "09:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "¿Suela blanca o suela marrón? Elige una 👟 #Shorts",
+ "descripcion": "¿Suela blanca o suela marrón de goma? La blanca pega con todo, pero con el aire y el sol amarillea; la marrón es más blanda y agarra más. Comenta 1 o 2.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #encuesta #Barcelona",
+ "tags": [
+  "suela blanca",
+  "suela marrón",
+  "suela gum",
+  "zapatillas suela de goma",
+  "suela amarilla",
+  "encuesta",
+  "tú qué eliges",
+  "sneakers",
+  "zapatillas",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2027-01-01.mp4",
+ "proyecto": "2027-01-01_suela_blanca_gum",
+ "formato": "12 Encuesta",
+ "gancho": "¿Suela blanca o suela marrón? Solo una.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 12 Encuesta (ronda 2) con marcador 1 vs 2 (E9, 3/3); MEJORA: gancho más corto (7 palabras, la pregunta entera en 1,9 s) y tiempos de frase corregidos a mano con los silencios reales de la voz; iconos nuevos suela blanca, suela marrón de goma, suela amarilleada con sol y monopatín; las dos tarjetas del gancho desde el fotograma 1; bucle de frase partida 'porque tú decides:' → '¿Suela blanca o suela marrón?'; música urbano; ≤ 24 s",
+ "experimento": "E6 (formato 12, ronda 2) · E1-A · E7-A (09:00) · E9-A (marcador, 3/3) · gancho corto",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2027-01-01T05:52:39+00:00"
+ }
+}
