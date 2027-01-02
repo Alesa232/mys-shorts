@@ -1,0 +1,34 @@
+{
+ "fecha": "2027-01-02",
+ "turno": 1,
+ "hora": "09:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "POV: regalas zapatillas por Reyes y no sabes su talla 👑👟 #Shorts",
+ "descripcion": "¿Vas a regalar zapatillas por Reyes y no sabes su talla? Mira la etiqueta de dentro de la lengüeta, y ojo, que cada marca talla distinto.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #Reyes #regalos #Barcelona",
+ "tags": [
+  "Reyes",
+  "regalo de Reyes",
+  "regalar zapatillas",
+  "talla de zapatillas",
+  "saber la talla",
+  "POV",
+  "zapatillas",
+  "sneakers",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2027-01-02.mp4",
+ "proyecto": "2027-01-02_pov_talla_reyes",
+ "formato": "8 POV / humor",
+ "gancho": "POV: vas a regalar zapatillas por Reyes y no sabes su talla.",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 8 POV (ronda 2, el formato con más suscriptores) con tema de temporada (Reyes, a 4 días); golpe de zoom por escena; MEJORA: iconos nuevos corona de Reyes, etiqueta de talla en la lengüeta y calendario 6 ENE; las dos tarjetas del gancho desde el fotograma 1; bucle de frase partida 'quedan cuatro días y…' → 'POV: vas a regalar…'; música alegre",
+ "experimento": "E6 (formato 8, ronda 2) · E1-A · E7-A (09:00) · E10-A (extra) · tema de temporada",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2027-01-02T05:52:41+00:00"
+ }
+}
