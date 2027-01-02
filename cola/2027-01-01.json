@@ -3,7 +3,7 @@
  "turno": 1,
  "hora": "09:00",
  "zona": "Europe/Madrid",
- "estado": "listo",
+ "estado": "publicado",
  "titulo": "¿Suela blanca o suela marrón? Elige una 👟 #Shorts",
  "descripcion": "¿Suela blanca o suela marrón de goma? La blanca pega con todo, pero con el aire y el sol amarillea; la marrón es más blanda y agarra más. Comenta 1 o 2.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #encuesta #Barcelona",
  "tags": [
@@ -31,5 +31,7 @@
   "ok": true,
   "pruebas": 17,
   "fecha": "2027-01-01T05:52:39+00:00"
- }
+ },
+ "video_id": "YEKgMRa8zbc",
+ "url": "https://youtube.com/shorts/YEKgMRa8zbc"
 }
