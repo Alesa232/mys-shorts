@@ -1,0 +1,34 @@
+{
+ "fecha": "2027-01-02",
+ "turno": 2,
+ "hora": "19:00",
+ "zona": "Europe/Madrid",
+ "estado": "listo",
+ "titulo": "¿Para qué sirve lo que viene en la caja de tus zapatillas? 📦👟 #Shorts",
+ "descripcion": "¿Para qué sirve el papel de dentro, el papel fino que las envuelve y la bolsita de la caja de tus zapatillas? Antes de tirar la caja de Reyes, mira esto.\nRopa y zapatillas en el Mercat dels Encants, Barcelona · Planta 2, letra E, puestos 767 y 768.\n\n#Shorts #zapatillas #sneakers #Reyes #Barcelona",
+ "tags": [
+  "caja de zapatillas",
+  "para qué sirve",
+  "gel de sílice",
+  "bolsita de la caja",
+  "papel de seda",
+  "Reyes",
+  "zapatillas",
+  "sneakers",
+  "Encants",
+  "Barcelona",
+  "MARKINGYOURSTYLE"
+ ],
+ "categoria": "26",
+ "video_url": "https://raw.githubusercontent.com/Alesa232/mys-shorts/main/cola/2027-01-02_2.mp4",
+ "proyecto": "2027-01-02b_caja_reyes",
+ "formato": "10 ¿Para qué sirve?",
+ "gancho": "¿Para qué sirve todo lo que viene en la caja de tus zapatillas?",
+ "tecnica": "2.5D + subtítulos dinámicos, voz Tony; 10 ¿Para qué sirve? (ronda 2) con tema de temporada (la caja del regalo de Reyes); golpe de zoom por escena; MEJORA: iconos nuevos relleno de papel en la puntera, zapatilla envuelta en papel de seda y corona de Reyes; las dos tarjetas del gancho desde el fotograma 1; bucle de frase partida 'antes de tirar la caja, piensa:' → '¿Para qué sirve todo lo que viene…?'; música urbano",
+ "experimento": "E6 (formato 10, ronda 2) · E1-A · E7-B (19:00) · E10-A (extra) · tema de temporada",
+ "qa": {
+  "ok": true,
+  "pruebas": 17,
+  "fecha": "2027-01-02T05:54:52+00:00"
+ }
+}
